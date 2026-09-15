@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Felipe Alex, Developer focado em experiências digitais modernas, performáticas e escaláveis."
+    />
+    <meta name="theme-color" content="#0D0D0D" />
+    <title>Felipe Alex Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <canvas class="particle-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Felipe Alex Portfolio">
+        <span>Felipe</span>Alex
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home"> 
+        <div class="hero-content reveal">
+          <p class="eyebrow">Olá, eu sou</p>
+          <h1>Felipe Alex</h1>
+          <h2>Developer</h2>
+          <p class="hero-copy">
+            Criando experiências digitais modernas, performáticas e escaláveis com foco em interfaces limpas,
+            código consistente e produto pronto para crescer.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-filled" href="#projects">Ver Projetos</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Representação visual do desenvolvedor Felipe Alex">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="avatar-card">
+            <div class="avatar-glow"></div>
+            <div class="avatar">
+              <img src="Perfil-Port.jpeg" alt="Foto de Felipe Alex" />
+            </div>
+            <div class="status-pill">
+              <span></span>
+              Disponível para projetos
+            </div>
+          </div>
+          <div class="floating-chip chip-react">React</div>
+          <div class="floating-chip chip-js">JavaScript</div>
+          <div class="floating-chip chip-php">PHP</div>
+          <div class="floating-chip chip-node">Node.JS</div>
+          <div class="floating-chip chip-python">Python</div>
+          <div class="floating-chip chip-sql">SQL</div>
+        </div>
+      </section>
+
+      <section class="section-shell compact reveal" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Stack</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">React</article>
+          <article class="skill-card">Node.js</article>
+          <article class="skill-card">PHP</article>
+          <article class="skill-card">Python</article>
+          <article class="skill-card">SQL</article>
+          <article class="skill-card">TailwindCSS</article>
+          <article class="skill-card">SASS</article>
+          <article class="skill-card">JavaScript</article>
+        </div>
+      </section>
+
+      <section class="section-shell compact reveal" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Portfólio</p>
+            <h2>Projetos</h2>
+          </div>
+          <p class="projects-hint">Arraste, use as setas ou clique nos cards.</p>
+        </div>
+
+        <div class="card-stack" id="projectCardStack" tabindex="0" aria-label="Carrossel de projetos">
+          <div class="card-stack-stage">
+            <div class="card-stack-spotlight card-stack-spotlight-top" aria-hidden="true"></div>
+            <div class="card-stack-spotlight card-stack-spotlight-bottom" aria-hidden="true"></div>
+
+            <article class="stack-card" data-project-index="0">
+              <img src="assets/clinica-alexsander-preview.png" alt="Captura de tela do projeto Clínica Alexsander" loading="eager" />
+              <div class="stack-card-overlay"></div>
+              <div class="stack-card-content">
+                <span class="stack-card-tag">PHP + MySQL</span>
+                <h3>Clínica Alexsander</h3>
+                <p>Sistema web de agendamentos médicos com autenticação, gestão administrativa, regras de negócio e validações no backend.</p>
+                <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                <div class="card-actions">
+                  <a href="https://clinicaalexsander.wuaze.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                  <a href="https://github.com/Felipealeex/ClinicaAlexsander/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-project-index="1">
+              <img src="assets/getbus-preview.png" alt="Captura de tela do projeto GetBus BR" loading="eager" />
+              <div class="stack-card-overlay"></div>
+              <div class="stack-card-content">
+                <span class="stack-card-tag">PHP + MySQL</span>
+                <h3>GetBus BR</h3>
+                <p>Sistema de reserva de passagens de ônibus com login, escolha de assentos, validações de compra, controle de disponibilidade e geração de passagem.</p>
+                <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+                <div class="card-actions">
+                  <a href="https://getbus.wuaze.com/?i=1" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                  <a href="https://github.com/Felipealeex/GetBus" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-project-index="2">
+              <img src="assets/netwatch-preview.png" alt="Dashboard do projeto NetWatch" loading="eager" />
+              <div class="stack-card-overlay"></div>
+              <div class="stack-card-content">
+                <span class="stack-card-tag">Python</span>
+                <h3>NetWatch</h3>
+                <p>Plataforma de monitoramento de computadores e servidores em tempo real. Coleta métricas de CPU, RAM e disco, acompanha o status das máquinas e atualiza o dashboard automaticamente.</p>
+                <div class="tag-row"><span>Python</span><span>API</span><span>Monitoramento</span></div>
+                <div class="card-actions">
+                  <a href="https://github.com/Felipealeex/netwatch" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-project-index="3">
+              <img src="assets/sara-semijoias-preview.png" alt="Página inicial do projeto Sara Semi Joias" loading="eager" />
+              <div class="stack-card-overlay"></div>
+              <div class="stack-card-content">
+                <span class="stack-card-tag">Front-End</span>
+                <h3>Sara Semi Joias</h3>
+                <p>Site responsivo de catálogo e apresentação de semijoias, criado com foco em identidade visual, experiência de navegação e uma interface elegante para desktop e mobile.</p>
+                <div class="tag-row"><span>JavaScript</span><span>HTML</span><span>TailwindCSS</span></div>
+                <div class="card-actions">
+                  <a href="https://lojasarasemijoias.com.br/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                  <a href="https://github.com/Felipealeex/sara-semijoias" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-project-index="4">
+              <img src="assets/fincore-preview.png" alt="Tela de login do projeto FinCore" loading="eager" />
+              <div class="stack-card-overlay"></div>
+              <div class="stack-card-content">
+                <span class="stack-card-tag">Java Back-End</span>
+                <h3>FinCore</h3>
+                <p>Sistema bancário full-stack com API REST em Java e Spring Boot, autenticação JWT, contas bancárias, depósitos, saques, transferências e extrato. Inclui controle de acesso por usuário e transações com @Transactional para manter a consistência das operações.</p>
+                <div class="tag-row"><span>Java 21</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>H2</span></div>
+                <div class="card-actions">
+                  <a href="https://github.com/Felipealeex/FinCore" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-stack-controls" aria-label="Navegação do carrossel">
+            <button class="stack-arrow stack-prev" type="button" aria-label="Projeto anterior">←</button>
+            <div class="stack-dots" role="tablist" aria-label="Selecionar projeto"></div>
+            <button class="stack-arrow stack-next" type="button" aria-label="Próximo projeto">→</button>
+            <a class="stack-open-link" href="https://clinicaalexsander.wuaze.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir projeto atual em nova aba">↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell split reveal" id="about">
+        <div class="about-media">
+          <div class="portrait">
+            <img src="portrait.jpeg" alt="Foto de Felipe Alex" />
+            <span>Felipe Alex</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Sobre mim</p>
+          <h2>Desenvolvedor com olhar de produto e execução técnica.</h2>
+          <p>
+            Trabalho na criação de interfaces modernas e sistemas web escaláveis, equilibrando performance,
+            clareza visual e manutenção saudável do código.
+            
+          </p>
+          <div class="highlight-grid">
+            <div>
+              <strong>4+</strong>
+              <span>Anos de experiência</span>
+            </div>
+            <div>
+              <strong>Full-Stack</strong>
+              <span>Especialidade principal</span>
+            </div>
+            <div>
+              <strong>Java</strong>
+              <span>Stack principal</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell compact reveal" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Trajetória</p>
+          <h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p>NOWADAYS</p>
+              <h3>Full-Stack Developer</h3>
+              <span>Migrando para Back-END, Com foco em principal em JAVA</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p>Start</p>
+              <h3>Front-End</h3>
+              <span>Construção de experiências digitais com foco em performance, usabilidade e bonito aos olhos.</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-shell reveal" id="contact">
+        <p class="eyebrow">Contato</p>
+        <h2>Vamos construir algo juntos?</h2>
+        <p>Disponível para projetos, colaborações e oportunidades em desenvolvimento web.</p>
+        <div class="contact-links">
+          <a href="mailto:felipealeexo@gmail.com" target="_blank">Email</a>
+          <a href="https://www.linkedin.com/in/felipe-alex-689153252/" aria-label="LinkedIn de Felipe Alex" target="_blank">LinkedIn</a>
+          <a href="https://github.com/Felipealeex" aria-label="GitHub de Felipe Alex" target="_blank">GitHub</a>
+          <a href="https://www.instagram.com/felipealeex/" aria-label="Instagram de Felipe Alex" target="_blank">Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Felipe Alex. Todos os direitos reservados.</p>
+      <div>
+        <a href="https://github.com/Felipealeex" aria-label="GitHub" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/felipe-alex-689153252/" aria-label="LinkedIn" target="_blank">LinkedIn</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
